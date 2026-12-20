@@ -1,60 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>Amerigo Vegliante</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amerigo Vegliante</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body id="up">
-    <main>
-        <div class="section">
-            <img src="https://avatars.githubusercontent.com/u/203085494?v=4" alt="Amerigo Vegliante">
-            
-            <div class="introduction-section">
-                <h2>Introduction</h2>
-                <p>
-                    Hello! My name is Amerigo and I'm a graduate student in Computer Science at the University of Padua, Italy, I'm majoring in Artificial Intelligence with a minor in Data and Process Management. I've been studying Computer Science and, in general, anything IT related since highschool where I graduated as an IT Technician and then I kept the interest in the subject graduating Bachelor in Computer Science at the University of Padua. My areas of interest is Machine Learning, Deep Learning and anything AI related.
-                </p>
-            </div>
-            
-        </div>
-        <div class="section">
-            <h2>Projects</h2>
-                <div class="projects-container">
-                    <div class="project">
-                        <h3>Shelfr</h3>
-                        <p>Shelfr is a simple Media Collection Manager I built with C++ and the Qt Framework for a University course project, it allows you to manage your personal media collection including books, films, music and videogames (with some tweaks its possible to extend the items you can add). Everything is stored for persistency in a simply formatted json file. This project was made for the BSc Computer Science course "Object Oriented Programming".</p>
-                        <a href="https://www.github.com/amerigovegliante/shelfr" class="look-it-up animate-up" target="_blank">Look it up!</a>
-                    </div>
-                    <div class="project">
-                        <h3>Matrix Diagonalization</h3>
-                        <p>Matrix Diagonaliation is a proejct made in MATLAB whose goal is to study the numerical diagonalization of matrices generated with prescribed eigenvalues and multiplicities, with this project we calculate the maximum multiplicity of eigenvalues for which the process remains stable and the effect of clustering eigenvalues on the success diagonalization of the matrix, all of it is nicely demonstrated with graphs.</p>
-                        <a href="https://www.github.com/amerigovegliante/matrix-diagonalization" class="look-it-up animate-up" target="_blank">Look it up!</a>
-                    </div>
-                    <div class="project">
-                        <h3>Pasticceria Padovana</h3>
-                        <p>Pasticceria Padovana is a complete website with HTML, CSS, JS and PHP that me and some other colleagues from University made for the course "Web Technologies", it follows the indications given by the professor regarding accessibilty. We partecipated in the "Accattivante Accessibile" competition with it, we did not win even though we had received some compliements by the judge for it.</p>
-                        <a href="https://caa.studenti.math.unipd.it/gdelucch/" class="look-it-up animate-up" target="_blank">Look it up!</a>
-                    </div>
-                    <div class="project">
-                        <h3>Sentiment-News Analysis Pipeline</h3>
-                        <p>SNAP is my BSc Thesis Project, it's a Machine Learning Model that combines various features like the energy cost of production for a Bitcoin, the hashrate, the market price and the estimated sentiment value towards it, calculated by a Google Gemini model and taken from reddit posts and then gives it to an XGBoost Classificator to predict wether the next week the coin will gain or lose value.</p>
-                        <a href="https://www.github.com/amerigovegliante/snap" class="look-it-up animate-up" target="_blank">Look it up!</a>
-                    </div>
-                    <div class="project">
-                        <h3>Machine Learning Repository</h3>
-                        <p>A simple repository for my learning journey for machine learning concepts like regression, classification, neural networks, evaluation parameters, loss function, dataset preprocessing ecc. In this repository I worked to some of the most used learning example problems like the MNIST digit classification, CIFAR10 image classification, Iris Flower classification, California housing regression, email spam vs ham classification ecc. </p>
-                        <a href="https://www.github.com/amerigovegliante/machine-learning" class="look-it-up animate-up" target="_blank">Look it up!</a>
-                    </div>
-                </div>
-        </div>
-    </main>
-    <footer>
+<body>
+  <main class="container">
+    <header class="profile-header">
+      <img src="https://avatars.githubusercontent.com/u/203085494?v=4" alt="Amerigo Vegliante" class="avatar" />
+      <div class="header-text">
+        <h1>Amerigo Vegliante</h1>
+        <p class="subtitle">Computer Science &bull; M.Sc. Student &bull; AI, MLOps &amp; Big Data</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">Education</h2>
+      <ul>
+        <li>
+          <strong>B.Sc. in Computer Science</strong> &mdash; University of Padua<br />
+          <span class="detail">Thesis: <em>Predicting Bitcoin price movements through Sentiment Analysis of Social Posts</em>.</span>
+        </li>
+        <li>
+          <strong>M.Sc. in Computer Science <em>(ongoing)</em></strong> &mdash; University of Padua<br />
+          <span class="detail">Curriculum focused on Artificial Intelligence, MLOps, and Big Data Computing.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="project">
+        <h3>
+          <a href="https://github.com/amerigovegliante?tab=repositories" target="_blank" rel="noopener noreferrer">Bitcoin Sentiment Pipeline (May 2026)</a>
+        </h3>
         <p>
-        ©2026 Amerigo Vegliante
+          My B.Sc. thesis project: a software pipeline designed to retrieve data (Reddit sentiment, market metrics, blockchain data, and Fear &amp; Greed index) on a weekly granularity to predict price changes.
         </p>
-        <a href="#up" class="go-up animate-up">↑</a>
+      </div>
+
+      <div class="project">
+        <h3>
+          <a href="https://github.com/amerigovegliante?tab=repositories" target="_blank" rel="noopener noreferrer">Machine Learning Notebooks (September 2026)</a>
+        </h3>
+        <p>
+          A collection of Jupyter notebooks exploring neural network architectures to solve tasks such as image labeling and price prediction.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <h2>Contact</h2>
+      <nav class="links" aria-label="Contact links">
+        <a href="mailto:amerigo.vegliante@gmail.com">E-mail</a>
+        <span>&middot;</span>
+        <a href="https://www.linkedin.com/in/amerigo-vegliante-9b55801a9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>&middot;</span>
+        <a href="https://github.com/amerigovegliante" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </footer>
+  </main>
 </body>
 </html>
